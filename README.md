@@ -144,4 +144,5 @@ Improve case investigation techniques for better closure rates
 For questions, feedback, or collaboration:
 
 LinkedIn: www.linkedin.com/in/rahul-pal-81ab29272
+
 Email: pal164087@gmail.com
